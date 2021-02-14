@@ -1,1 +1,3 @@
-Welcome to the augury wiki!
+Some tips and tricks for using Augury.
+
+- [[Configuration Examples]]
