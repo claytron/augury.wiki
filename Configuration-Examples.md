@@ -58,6 +58,9 @@ We can add a bit of spacing and get rid of the dashes on subsequent lines to mak
 
 ```yaml
 attribution: true
+# Have to enable links to get any tweets from this account
+links: true
+# Then just remove them all
 remove_links: true
 transforms:
   shituserstories:
